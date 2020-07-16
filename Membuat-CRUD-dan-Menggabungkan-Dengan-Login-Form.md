@@ -59,6 +59,65 @@ Ketika Delete/Hapus User :
 ![image](https://user-images.githubusercontent.com/62318109/87640461-f346f600-c770-11ea-8423-f74903f3aaac.png)
 
 
+### Langkah Mengehubungkan Login_Form dengan CRUD :
+1. Tambahkan/Masukkan Model dan Controller login form ke dalam project crud, seperti berikut : 
+* Model
+
+![image](https://user-images.githubusercontent.com/62318109/87640849-8849ef00-c771-11ea-9ca8-6f2335c7f937.png)
+
+*Controller 
+
+![image](https://user-images.githubusercontent.com/62318109/87640959-aa437180-c771-11ea-97fd-368f056916e0.png)
+![image](https://user-images.githubusercontent.com/62318109/87641005-b7f8f700-c771-11ea-9772-e7c54d97b1d0.png)
+![image](https://user-images.githubusercontent.com/62318109/87641055-c9da9a00-c771-11ea-96f4-4099bb9e3a5c.png)
+![image](https://user-images.githubusercontent.com/62318109/87641087-d4952f00-c771-11ea-96b0-40a73b260d12.png)
+
+jangan lupa disesuaikan antara controller, model, dan view jika penamaan file baru, syntaks baru, dan nama tabel baru sehingga konsisten. 
+
+2. Tambahkan view login form ke dalam project crud : 
+
+*Login.php atau bagian body 
+
+![image](https://user-images.githubusercontent.com/62318109/87641601-8a607d80-c772-11ea-9386-0d4353f0354a.png)
+
+*Buat folder baru bernama templates yang file folder header, footer, wrapper, dan content.
+
+![image](https://user-images.githubusercontent.com/62318109/87641750-bf6cd000-c772-11ea-9587-e07eacc10919.png)
+
+*Buat form register dengan nama register.php
+
+![image](https://user-images.githubusercontent.com/62318109/87641862-ea572400-c772-11ea-8617-68f3f3512510.png)
+
+3. Buat tabel baru pada database pos_db dengan nama user. Kemudian buat tabel sama persis dengan tabel pada database form_login_db. Sebagai berikut : 
+
+![image](https://user-images.githubusercontent.com/62318109/87642153-576ab980-c773-11ea-9023-6fb7a964e7d7.png)
+
+4. Buka routes.php lalu ubah nama controller yang awalnya controller crud menjadi controller form login. 
+
+![image](https://user-images.githubusercontent.com/62318109/87642335-939e1a00-c773-11ea-9142-c178e168d4ba.png)
+
+Ini karena ketika project dirun, yang akan pertama kali tampil adalah views form login yang kemudian akan direct ke halaman crud jika username/email dan password benar.
+
+5. jangan lupa atur juga base_url pada bagian "app/Config/App.php" sehingga ter-link dengan halaman awal project.
+
+![image](https://user-images.githubusercontent.com/62318109/87642559-e7106800-c773-11ea-83a9-2d0335eff48b.png)
+
+6. Jika semua sudah benar maka tampilannya seerti berikut : 
+
+* Ketika project dirun 
+
+![image](https://user-images.githubusercontent.com/62318109/87642758-217a0500-c774-11ea-900b-a2621f8f9e82.png)
+
+*Masukkan Email dan Password lalu lakukan login. 
+
+![image](https://user-images.githubusercontent.com/62318109/87642797-35256b80-c774-11ea-8659-f1484113afec.png)
+![image](https://user-images.githubusercontent.com/62318109/87644219-0a3c1700-c776-11ea-8233-0d2ba6c1dab9.png)
+
+ 
+
+
+
+
 
 
 
